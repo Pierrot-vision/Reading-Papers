@@ -25,7 +25,7 @@
 
 ## 📰 News
 
-- **2026-12-10** — 📂 `Study` 섹션 신설: [패션 코디에서 AUC란?](Study/auc_outfit.png) · [Flow Matching이란?](Study/flow_matching.png) · [FLUX.3의 PE·RoPE란?](Study/flux3_pe.png) 직접 그린 개념 정리 그림 3장 추가
+- **2026-12-10** — 📂 `Study` 섹션 신설: [패션 코디에서 AUC란?](Study/auc_outfit.png) · [Flow Matching이란?](Study/flow_matching.png) · [FLUX.3의 PE·RoPE란?](Study/flux3_pe.png) · [DiT란?](Study/dit.png) 직접 그린 개념 정리 그림 4장 추가
 - **2026-11-19** — [eDMD](Diffusion-Distillation/PAPER_eDMD.md) (Diffusion-Distillation) 리뷰 추가 — 끝점 분포 매칭 few-step 증류
 - **2026-10-26** — [DiffusionOPD](Diffusion-Distillation/PAPER_DiffusionOPD.md) · [DanceOPD](Diffusion-Distillation/PAPER_DanceOPD.md) · [ArcFlow](Diffusion-Distillation/PAPER_ArcFlow.md) · [PVD](Diffusion-Distillation/PAPER_PVD.md) (Diffusion-Distillation) 리뷰 추가
 - **2026-10-22** — [GroundAnything](VLM/PAPER_GroundAnything.md) (VLM) 리뷰 추가 — 블록 확산 grounding
@@ -39,6 +39,7 @@
 
 | No | Title | Related | Figure | Updated |
 |---|---|---|---|---|
+| 4 | [DiT (Diffusion Transformer)란? — U-Net→Transformer 전환·patchify·adaLN-Zero·MMDiT (SD3·FLUX) 확장 한 장 정리](Study/dit.png) | Diffusion | [png](Study/dit.png) | 2026-12-10 |
 | 3 | [FLUX.3의 위치 정보 (PE·RoPE)란? — 절대 PE→RoPE→4축 (t,h,w,l) 계보·회전 원리 한 장 정리](Study/flux3_pe.png) | Diffusion | [png](Study/flux3_pe.png) | 2026-12-10 |
 | 2 | [Flow Matching이란? — CNF→DDPM→DDIM→FM 계보·선형 보간·marginal velocity 한 장 정리](Study/flow_matching.png) | Diffusion | [png](Study/flow_matching.png) | 2026-12-10 |
 | 1 | [패션 코디(Outfit)에서 AUC란? — GT 쌍 비교·ROC·Mann-Whitney U 한 장 정리](Study/auc_outfit.png) | Recommendation (CSA-Net·TCOR) | [png](Study/auc_outfit.png) | 2026-12-10 |
