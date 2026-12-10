@@ -208,4 +208,5 @@
 
 | No | Title | Related | Figure | Updated |
 |---|---|---|---|---|
+| 2 | [Flow Matching이란? — CNF→DDPM→DDIM→FM 계보·선형 보간·marginal velocity 한 장 정리](Study/flow_matching.png) | Diffusion | [png](Study/flow_matching.png) | 2026-12-10 |
 | 1 | [패션 코디(Outfit)에서 AUC란? — GT 쌍 비교·ROC·Mann-Whitney U 한 장 정리](Study/auc_outfit.png) | Recommendation (CSA-Net·TCOR) | [png](Study/auc_outfit.png) | 2026-12-10 |
