@@ -25,7 +25,7 @@
 
 ## 📰 News
 
-- **2026-12-10** — 📂 `Study` 섹션 신설: [패션 코디에서 AUC란?](Study/auc_outfit.png) 직접 그린 개념 정리 그림 추가
+- **2026-12-10** — 📂 `Study` 섹션 신설: [패션 코디에서 AUC란?](Study/auc_outfit.png) · [Flow Matching이란?](Study/flow_matching.png) 직접 그린 개념 정리 그림 2장 추가
 - **2026-11-19** — [eDMD](Diffusion-Distillation/PAPER_eDMD.md) (Diffusion-Distillation) 리뷰 추가 — 끝점 분포 매칭 few-step 증류
 - **2026-10-26** — [DiffusionOPD](Diffusion-Distillation/PAPER_DiffusionOPD.md) · [DanceOPD](Diffusion-Distillation/PAPER_DanceOPD.md) · [ArcFlow](Diffusion-Distillation/PAPER_ArcFlow.md) · [PVD](Diffusion-Distillation/PAPER_PVD.md) (Diffusion-Distillation) 리뷰 추가
 - **2026-10-22** — [GroundAnything](VLM/PAPER_GroundAnything.md) (VLM) 리뷰 추가 — 블록 확산 grounding
