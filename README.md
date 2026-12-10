@@ -14,6 +14,7 @@
   <a href="#-3d"><img src="https://img.shields.io/badge/3D-red.svg" alt="3D"/></a>
   <a href="#-recommendation"><img src="https://img.shields.io/badge/Recommendation-lightgrey.svg" alt="Recommendation"/></a>
   <a href="#-forecasting"><img src="https://img.shields.io/badge/Forecasting-blue.svg" alt="Forecasting"/></a>
+  <a href="#-study"><img src="https://img.shields.io/badge/Study-ff69b4.svg" alt="Study"/></a>
 </p>
 
 <p align="center">
@@ -24,11 +25,11 @@
 
 ## 📰 News
 
+- **2026-12-10** — 📂 `Study` 섹션 신설: [패션 코디에서 AUC란?](Study/auc_outfit.png) 직접 그린 개념 정리 그림 추가
 - **2026-11-19** — [eDMD](Diffusion-Distillation/PAPER_eDMD.md) (Diffusion-Distillation) 리뷰 추가 — 끝점 분포 매칭 few-step 증류
 - **2026-10-26** — [DiffusionOPD](Diffusion-Distillation/PAPER_DiffusionOPD.md) · [DanceOPD](Diffusion-Distillation/PAPER_DanceOPD.md) · [ArcFlow](Diffusion-Distillation/PAPER_ArcFlow.md) · [PVD](Diffusion-Distillation/PAPER_PVD.md) (Diffusion-Distillation) 리뷰 추가
 - **2026-10-22** — [GroundAnything](VLM/PAPER_GroundAnything.md) (VLM) 리뷰 추가 — 블록 확산 grounding
 - **2026-09-30** — [LocateAnything](VLM/PAPER_LocateAnything.md) (VLM, ECCV 2026) 리뷰 추가
-- **2026-09-23** — [Qwen-Image-2.1](Diffusion/PAPER_Qwen-Image-2.1.md) (Diffusion) 리뷰 추가 — 2.0의 첫 공개 구현 릴리스 분석
 
 ---
 
@@ -200,3 +201,11 @@
 | 3 | [A decoder-only foundation model for time-series forecasting](Forecasting/PAPER_TimesFM.md) | ICML 2024 | [arxiv](https://arxiv.org/abs/2310.10688) | [github](https://github.com/google-research/timesfm) | 2026-09-14 |
 | 2 | [iTransformer: Inverted Transformers Are Effective for Time Series Forecasting](Forecasting/PAPER_iTransformer.md) | ICLR 2024 (Spotlight) | [arxiv](https://arxiv.org/abs/2310.06625) | [github](https://github.com/thuml/iTransformer) | 2026-09-08 |
 | 1 | [A Time Series is Worth 64 Words: Long-term Forecasting with Transformers](Forecasting/PAPER_PatchTST.md) | ICLR 2023 | [arxiv](https://arxiv.org/abs/2211.14730) | [github](https://github.com/yuqinie98/PatchTST) | 2026-09-08 |
+
+## 📂 Study
+
+> 논문 리뷰 중 나온 개념을 직접 그림으로 정리한 학습 노트.
+
+| No | Title | Related | Figure | Updated |
+|---|---|---|---|---|
+| 1 | [패션 코디(Outfit)에서 AUC란? — GT 쌍 비교·ROC·Mann-Whitney U 한 장 정리](Study/auc_outfit.png) | Recommendation (CSA-Net·TCOR) | [png](Study/auc_outfit.png) | 2026-12-10 |
