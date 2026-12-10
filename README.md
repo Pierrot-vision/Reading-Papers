@@ -5,6 +5,7 @@
 <h1 align="center">📚 Reading-Papers</h1>
 
 <p align="center">
+  <a href="#-study"><img src="https://img.shields.io/badge/Study-ff69b4.svg" alt="Study"/></a>
   <a href="#-deep-learning"><img src="https://img.shields.io/badge/Deep--Learning-9cf.svg" alt="Deep Learning"/></a>
   <a href="#-diffusion"><img src="https://img.shields.io/badge/Diffusion-blueviolet.svg" alt="Diffusion"/></a>
   <a href="#-llm"><img src="https://img.shields.io/badge/LLM-success.svg" alt="LLM"/></a>
@@ -14,7 +15,6 @@
   <a href="#-3d"><img src="https://img.shields.io/badge/3D-red.svg" alt="3D"/></a>
   <a href="#-recommendation"><img src="https://img.shields.io/badge/Recommendation-lightgrey.svg" alt="Recommendation"/></a>
   <a href="#-forecasting"><img src="https://img.shields.io/badge/Forecasting-blue.svg" alt="Forecasting"/></a>
-  <a href="#-study"><img src="https://img.shields.io/badge/Study-ff69b4.svg" alt="Study"/></a>
 </p>
 
 <p align="center">
@@ -32,6 +32,15 @@
 - **2026-09-30** — [LocateAnything](VLM/PAPER_LocateAnything.md) (VLM, ECCV 2026) 리뷰 추가
 
 ---
+
+## 📂 Study
+
+> 논문 리뷰 중 나온 개념을 직접 그림으로 정리한 학습 노트.
+
+| No | Title | Related | Figure | Updated |
+|---|---|---|---|---|
+| 2 | [Flow Matching이란? — CNF→DDPM→DDIM→FM 계보·선형 보간·marginal velocity 한 장 정리](Study/flow_matching.png) | Diffusion | [png](Study/flow_matching.png) | 2026-12-10 |
+| 1 | [패션 코디(Outfit)에서 AUC란? — GT 쌍 비교·ROC·Mann-Whitney U 한 장 정리](Study/auc_outfit.png) | Recommendation (CSA-Net·TCOR) | [png](Study/auc_outfit.png) | 2026-12-10 |
 
 ## 📂 Deep Learning
 
@@ -201,12 +210,3 @@
 | 3 | [A decoder-only foundation model for time-series forecasting](Forecasting/PAPER_TimesFM.md) | ICML 2024 | [arxiv](https://arxiv.org/abs/2310.10688) | [github](https://github.com/google-research/timesfm) | 2026-09-14 |
 | 2 | [iTransformer: Inverted Transformers Are Effective for Time Series Forecasting](Forecasting/PAPER_iTransformer.md) | ICLR 2024 (Spotlight) | [arxiv](https://arxiv.org/abs/2310.06625) | [github](https://github.com/thuml/iTransformer) | 2026-09-08 |
 | 1 | [A Time Series is Worth 64 Words: Long-term Forecasting with Transformers](Forecasting/PAPER_PatchTST.md) | ICLR 2023 | [arxiv](https://arxiv.org/abs/2211.14730) | [github](https://github.com/yuqinie98/PatchTST) | 2026-09-08 |
-
-## 📂 Study
-
-> 논문 리뷰 중 나온 개념을 직접 그림으로 정리한 학습 노트.
-
-| No | Title | Related | Figure | Updated |
-|---|---|---|---|---|
-| 2 | [Flow Matching이란? — CNF→DDPM→DDIM→FM 계보·선형 보간·marginal velocity 한 장 정리](Study/flow_matching.png) | Diffusion | [png](Study/flow_matching.png) | 2026-12-10 |
-| 1 | [패션 코디(Outfit)에서 AUC란? — GT 쌍 비교·ROC·Mann-Whitney U 한 장 정리](Study/auc_outfit.png) | Recommendation (CSA-Net·TCOR) | [png](Study/auc_outfit.png) | 2026-12-10 |
